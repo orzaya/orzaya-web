@@ -1,4 +1,4 @@
-import{a as e,c as t,i as n,l as r,o as i,t as a}from"./i18n-DFrzqQry.js";var o=r.plazoReclamacionesDias,s=[`aviso-legal`,`privacidad`,`cookies`,`condiciones`],c={es:((e=`[PENDIENTE]`)=>({updated:`Última actualización: noviembre de 2026`,"aviso-legal":{title:`Aviso legal`,html:`
+import{a as e,c as t,i as n,l as r,o as i,t as a}from"./i18n-CCQsGD5m.js";var o=r.plazoReclamacionesDias,s=[`aviso-legal`,`privacidad`,`cookies`,`condiciones`],c={es:((e=`[PENDIENTE]`)=>({updated:`Última actualización: noviembre de 2026`,"aviso-legal":{title:`Aviso legal`,html:`
 <p>En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de los datos del titular de este sitio web:</p>
 <ul><li><strong>Titular:</strong> ${t.COMPANY}</li><li><strong>CIF:</strong> ${t.CIF}</li>
 <li><strong>Domicilio:</strong> ${t.ADDRESS||t.CITY} (España)</li><li><strong>Email:</strong> ${t.EMAIL}</li><li><strong>Email de la sociedad titular (SHAWKI SERVICIOS PROFESIONALES, S.L.):</strong> ${t.EMAIL_SOC}</li><li><strong>Teléfono:</strong> ${t.PHONE}</li>
