@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://orzaya.es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://orzaya.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://orzaya.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://orzaya.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://orzaya.es/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://orzaya.es/zh/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://orzaya.es/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orzaya.es/"/>
+  </url>
+  <url>
+    <loc>https://orzaya.es/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://orzaya.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://orzaya.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://orzaya.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://orzaya.es/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://orzaya.es/zh/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://orzaya.es/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orzaya.es/"/>
+  </url>
+  <url>
+    <loc>https://orzaya.es/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://orzaya.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://orzaya.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://orzaya.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://orzaya.es/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://orzaya.es/zh/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://orzaya.es/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orzaya.es/"/>
+  </url>
+  <url>
+    <loc>https://orzaya.es/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://orzaya.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://orzaya.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://orzaya.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://orzaya.es/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://orzaya.es/zh/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://orzaya.es/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orzaya.es/"/>
+  </url>
+  <url>
+    <loc>https://orzaya.es/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://orzaya.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://orzaya.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://orzaya.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://orzaya.es/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://orzaya.es/zh/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://orzaya.es/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orzaya.es/"/>
+  </url>
+  <url>
+    <loc>https://orzaya.es/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://orzaya.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://orzaya.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://orzaya.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://orzaya.es/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://orzaya.es/zh/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://orzaya.es/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orzaya.es/"/>
+  </url>
+  <url><loc>https://orzaya.es/legal.html</loc></url>
+</urlset>

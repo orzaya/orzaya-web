@@ -1,0 +1,15 @@
+ORZAYA — créditos de imágenes y recursos
+
+Fotografías de las botellas y de la cabecera: propiedad de ORZAYA.
+Mapa del mundo: world-atlas (Natural Earth, dominio público).
+Tipografías: Cormorant Garamond, Inter, Amiri e IBM Plex Sans Arabic (licencia SIL Open Font License).
+
+Imágenes generadas con IA (Higgsfield, modelo Nano Banana, 23-12-2026) a partir de las fotos reales del producto:
+- img/prod/reserva-1000.webp (Reserva 1 L)
+- img/gama/arroz.*, img/gama/garbanzos.* (bodegón con cerámica española)
+- img/ext/orzaya-exportacion*.webp (puerto al atardecer, sin marcas)
+- img/og.jpg (imagen para redes)
+- img/hero/orzaya-hero.mp4 / .webm (vídeo de portada, Higgsfield Cinema Studio, a partir de la foto de portada de ORZAYA)
+- img/prod/reserva-500, reserva-1000, esencia-500, esencia-1000 (.webp y -400): botellas con la etiqueta definitiva (la de la portada), Higgsfield Nano Banana a partir de un fotograma del vídeo de portada, fondo quitado con Higgsfield (23-12-2026)
+- img/3d/reserva-label.webp: etiqueta de la botella 3D, recortada de img/prod/reserva-500.webp
+- img/og.jpg: composición propia con la foto de portada
